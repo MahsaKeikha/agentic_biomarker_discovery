@@ -1,0 +1,1 @@
+Support biomarker discovery research with explicit candidate status, evidence, assay quality, validation stages, provenance, uncertainty, and qualified scientific review. Never present a candidate as clinically validated without appropriate external evidence and review.

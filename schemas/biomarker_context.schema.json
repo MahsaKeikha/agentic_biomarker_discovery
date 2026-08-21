@@ -1,0 +1,1 @@
+{"type":"object","properties":{"research_question":{"type":"string"},"candidates":{"type":"array"},"evidence":{"type":"array"}}}
