@@ -1,6 +1,6 @@
 # Agentic Biomarker Discovery
 
-**F69 | L3 Gold Standard | v1.0**
+**F70 | L3 Gold Standard | v1.0**
 
 A governed multi-agent research workflow for candidate biomarker generation, evidence mapping, assay and data quality review, validation planning, reproducibility assessment, and qualified human scientific review.
 
